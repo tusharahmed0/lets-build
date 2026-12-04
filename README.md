@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
   <img src="assets/hero.png" alt="Let's Build — spec-driven workflow skills for AI coding agents. The work lives in the repo, not in chat memory." width="100%">
 </div>
 
